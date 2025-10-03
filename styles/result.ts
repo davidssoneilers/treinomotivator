@@ -1,0 +1,80 @@
+import { StyleSheet } from "react-native";
+
+export const resultStyles = StyleSheet.create({
+    container: {
+        flex: 1,
+        paddingHorizontal: 20,
+        backgroundColor: "#f5f5f5",
+    },
+    card: {
+        backgroundColor: 'white',
+        borderWidth: 1,
+        borderColor: '#E0E0E0',
+        borderRadius: 12,
+        padding: 20,
+        marginTop: 20,
+        flex: 1,
+        shadowColor: "#000",
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.1,
+        shadowRadius: 3.84,
+        elevation: 5,
+    },
+    cardHeader: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        marginBottom: 10,
+        justifyContent: 'space-between',
+        width: '100%',
+    },
+    card_title: {
+        fontWeight: 'bold',
+        fontSize: 18,
+        color: '#FF6B6B',
+    },
+    copyButton: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        paddingHorizontal: 10,
+        paddingVertical: 5,
+        borderRadius: 6,
+        backgroundColor: '#F7F7F7',
+        marginLeft: 10,
+    },
+    copyButtonText: {
+        fontSize: 12,
+        color: '#FF6B6B',
+        fontWeight: 'bold',
+        marginLeft: 5,
+    },
+    scroll_area: {
+        flex: 1,
+        width: '100%',
+        marginTop: 10,
+    },
+    card_text: {
+        marginTop: 10,
+        fontSize: 16,
+        lineHeight: 24,
+        color: '#333',
+        textAlign: 'justify',
+    },
+    backButton: {
+        backgroundColor: '#4ECDC4',
+        height: 50,
+        width: '100%',
+        marginVertical: 16,
+        borderRadius: 8,
+        alignItems: 'center',
+        justifyContent: 'center',
+        position: 'absolute',
+        bottom: 20,
+        alignSelf: 'center',
+        paddingHorizontal: 20,
+    },
+    button_text: {
+        color: 'white',
+        fontWeight: 'bold',
+        fontSize: 18
+    },
+});
